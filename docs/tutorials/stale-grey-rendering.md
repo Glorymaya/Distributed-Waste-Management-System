@@ -1,4 +1,4 @@
-# Stale grey rendering: tutorial outline
+# Stale grey rendering: tutorial.
 
 ## 1. What is a stale report?
 A stale report is a report that is old. Nobody has updated it for more than 7 days, so we can't be sure it is still true.
