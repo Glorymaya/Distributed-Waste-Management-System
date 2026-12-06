@@ -17,6 +17,11 @@ For example, a report is made on Monday. If nobody updates it before the next Mo
 
 Any new report on that place starts the 7 days again.
 ## 4. The grey style (#9E9E9E, 50% opacity)
+The stale marker has its own style in the project palette. The colour is grey, the code is #9E9E9E, and the marker is 50% transparent.
+
+The other colours show how full the bin is: green, amber, orange, red and purple. Grey is different, because it does not say how full the bin is. It says the report is too old.
+
+The palette is kept in one file, services/map/style/palette.json. If someone wants to change a colour, the project asks for a written decision (an ADR) first.
 ## 5. How the map decides (depends on Feature 23)
 ## 6. Accessibility: not only colour
 ## 7. Try it yourself
