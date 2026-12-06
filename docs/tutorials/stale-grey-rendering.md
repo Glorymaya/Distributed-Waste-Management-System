@@ -56,3 +56,8 @@ Mistake 3: changing the grey colour alone. The palette is shared by the whole pr
 
 Mistake 4: forgetting the legend. Without it, a person who cannot tell colours apart does not know what grey means.
 ## 9. Summary
+A stale report is a report with no update for more than 7 days. The map shows it in grey (#9E9E9E, 50% opacity), because the old colour can no longer be trusted.
+
+Feature 23 finds the old reports. Feature 29 draws them in grey. Grey is never the only signal: the legend must explain it.
+
+Remember: grey does not mean empty. It means "we don't know".
