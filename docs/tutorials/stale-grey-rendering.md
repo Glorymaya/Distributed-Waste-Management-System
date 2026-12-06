@@ -7,6 +7,9 @@ For example, someone says the bin at Ngousso is full. A week later nobody has ch
 
 That is why old reports are shown in grey on the map. Grey means: we don't know the real situation now.
 ## 2. Why a stale marker turns grey
+A marker's colour tells the operator how full a bin is. Red means the bin is almost full, so a truck is needed.
+
+But a colour is only true on the day it was reported. After 7 days, nobody knows if the bin is still full or already emptied. So the map must not keep showing red. It changes the marker to grey to say: this information is old, do not trust it.
 ## 3. The rule: no report for more than 7 days
 ## 4. The grey style (#9E9E9E, 50% opacity)
 ## 5. How the map decides (depends on Feature 23)
