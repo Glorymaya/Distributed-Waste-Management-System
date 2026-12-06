@@ -23,6 +23,13 @@ The other colours show how full the bin is: green, amber, orange, red and purple
 
 The palette is kept in one file, services/map/style/palette.json. If someone wants to change a colour, the project asks for a written decision (an ADR) first.
 ## 5. How the map decides (depends on Feature 23)
+The map does not measure the age of reports by itself. This work is shared between two features.
+
+Feature 23 (staleness) checks how old each report is. The project plans it as a scheduled job in the database. The time limit (7 days) is a setting called TTL.
+
+Feature 29 (my feature) shows the result on the map. When Feature 23 says a report is stale, the marker is drawn in grey.
+
+This is why Feature 29 needs Feature 23 to be merged first. This section follows the project plan, and I will check it again when Feature 23 is ready.
 ## 6. Accessibility: not only colour
 ## 7. Try it yourself
 ## 8. Common mistakes
