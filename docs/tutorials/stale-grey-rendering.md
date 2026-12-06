@@ -48,4 +48,11 @@ A bin at Ngousso was reported full on Monday, 1 December. Today is Tuesday, 9 De
 
 Answers: 1. Eight days. 2. Yes, because it is more than 7 days. 3. Grey (#9E9E9E, 50% opacity). 4. The 7 days start again, and the marker takes the colour of the new report.
 ## 8. Common mistakes
+Mistake 1: thinking grey means the bin is empty. Empty is green. Grey only means the report is old and we do not know the real state.
+
+Mistake 2: writing the number 7 directly in the code. The time limit is a setting (TTL), so it can be changed without touching the code.
+
+Mistake 3: changing the grey colour alone. The palette is shared by the whole project, so a change needs a written decision (an ADR) first.
+
+Mistake 4: forgetting the legend. Without it, a person who cannot tell colours apart does not know what grey means.
 ## 9. Summary
