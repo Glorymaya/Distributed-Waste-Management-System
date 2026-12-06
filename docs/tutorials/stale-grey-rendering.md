@@ -37,5 +37,15 @@ So the project says colour must not be the only signal. The map also uses differ
 
 For a stale marker, this means grey must not be the only sign. The legend must also say that grey means "old report, more than 7 days".
 ## 7. Try it yourself
+Try this exercise on paper. You do not need the code.
+
+A bin at Ngousso was reported full on Monday, 1 December. Today is Tuesday, 9 December, and nobody has updated it.
+
+1. How many days have passed?
+2. Is this report stale?
+3. What colour does the marker have on the map?
+4. A field agent sends a new report today. What happens to the marker?
+
+Answers: 1. Eight days. 2. Yes, because it is more than 7 days. 3. Grey (#9E9E9E, 50% opacity). 4. The 7 days start again, and the marker takes the colour of the new report.
 ## 8. Common mistakes
 ## 9. Summary
