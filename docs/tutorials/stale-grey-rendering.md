@@ -31,6 +31,11 @@ Feature 29 (my feature) shows the result on the map. When Feature 23 says a repo
 
 This is why Feature 29 needs Feature 23 to be merged first. This section follows the project plan, and I will check it again when Feature 23 is ready.
 ## 6. Accessibility: not only colour
+Some people cannot tell colours apart. This is called colour blindness. A printed map in black and white has the same problem.
+
+So the project says colour must not be the only signal. The map also uses different marker sizes and shapes, and the legend is always visible.
+
+For a stale marker, this means grey must not be the only sign. The legend must also say that grey means "old report, more than 7 days".
 ## 7. Try it yourself
 ## 8. Common mistakes
 ## 9. Summary
